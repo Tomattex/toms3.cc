@@ -115,7 +115,7 @@ a, button, .popup-button:hover, .popup-close:hover, .window-body button:hover {
     font-size: 11px;
 }
 
-.window-body p b, .window-body ul li b, .faq-block span b, .rule-block span b {
+.window-body p b, .window-body ul li b, .faq-block span b, .rule-block span b, .popup-body-content ul li b {
     color: rgb(59, 58, 58);
 }
 
@@ -140,15 +140,15 @@ a, button, .popup-button:hover, .popup-close:hover, .window-body button:hover {
     text-decoration: underline;
 }
 
-.window-body ul {
+.window-body ul, .popup-body-content ul {
     margin: 0;
 }
 
-.window-body ul li::marker { 
+.window-body ul li::marker, .popup-body-content ul li::marker { 
     color: #4c6e58;
 }
 
-.window-body ul li {
+.window-body ul li, .popup-body-content ul li {
     list-style-type: square;
     font-size: 11px;
 }
@@ -508,7 +508,7 @@ a, button, .popup-button:hover, .popup-close:hover, .window-body button:hover {
         gap: 8px;
     }
 
-    .window-body ul {
+    .window-body ul, .popup-body-content ul {
         padding: 0 20px;
     }
 
